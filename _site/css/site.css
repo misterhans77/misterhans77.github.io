@@ -449,9 +449,13 @@ button{font:inherit;color:inherit}
 .video-fallback a{color:#e8e4dc;text-decoration:underline;text-decoration-color:rgba(255,91,26,.65);text-underline-offset:3px}
 .gallery-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:26px}
 .gallery-item{min-width:0;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}
-.gallery-item img{width:100%;height:auto;display:block;background:#0d0f13}
+.gallery-item img,.gallery-item video{width:100%;height:auto;display:block;background:#0d0f13}
 .gallery-item figcaption{padding:11px 15px;border-top:1px solid var(--line);font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.5;color:#9a9da5}
 @media (min-width:760px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-item:first-child{grid-column:1/-1}}
+.gallery-grid--portrait{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gallery-grid--portrait .gallery-item:first-child{grid-column:auto}
+.gallery-grid--portrait .gallery-item figcaption{padding:9px 11px;font-size:.56rem}
+@media (min-width:760px){.gallery-grid--portrait{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.video-player img,.video-play{transition:none}}
 
 /* ---------- Bukti Karya (Ruang GTK) ---------- */
