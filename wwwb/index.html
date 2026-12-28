@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>WWWB → GitHub Pages Workflow | Mister Hans</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="WWWB → GitHub Pages Workflow" />
+<meta property="og:locale" content="en_US" />
+<link rel="canonical" href="https://misterhans77.github.io/wwwb/" />
+<meta property="og:url" content="https://misterhans77.github.io/wwwb/" />
+<meta property="og:site_name" content="Mister Hans" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="WWWB → GitHub Pages Workflow" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","headline":"WWWB → GitHub Pages Workflow","url":"https://misterhans77.github.io/wwwb/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="stylesheet" href="./style.css">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      
+      <h1><a href="https://misterhans77.github.io/">Mister Hans</a></h1>
+      
+
+      <h1 id="wwwb--github-pages-workflow">WWWB → GitHub Pages Workflow</h1>
+
+<h2 id="struktur-folder">Struktur Folder</h2>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>misterhans77.github.io/
+├── wwwb/                    ← Semua proyek WWWB di sini
+│   ├── index.html           ← Landing page proyek WWWB
+│   ├── website-kelas/       ← Contoh: website kelas 6
+│   │   ├── index.html
+│   │   ├── css/
+│   │   └── js/
+│   └── ppdb-online/         ← Contoh: PPDB online
+├── blog-images/             ← Blogspot images (existing)
+└── README.md
+</code></pre></div></div>
+
+<p>Setiap proyek di dalam <code class="language-plaintext highlighter-rouge">wwwb/</code> harus punya <code class="language-plaintext highlighter-rouge">index.html</code> di root-nya, supaya URL
+folder (<code class="language-plaintext highlighter-rouge">/wwwb/nama-proyek/</code>) langsung terbuka. Hermes menyiapkan folder,
+commit, dan push; langkah Publish dari editor dijalankan manual oleh user.</p>
+
+<h2 id="alur-workflow">Alur Workflow</h2>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>1. HERMES: Chat → scaffold folder wwwb/nama-proyek/
+     ↓
+2. WWWB: Build website (drag-drop blocks)
+     ↓
+3. WWWB: File → Publish → Local Folder → wwwb/nama-proyek/
+     ↓
+4. HERMES: commit + push ke GitHub
+     ↓
+5. GitHub Pages: live di misterhans77.github.io/wwwb/nama-proyek/
+</code></pre></div></div>
+
+<h2 id="perintah-cepat-dari-hermes-chat">Perintah Cepat (dari Hermes chat)</h2>
+
+<h3 id="push-website-wwwb-baru">Push website WWWB baru</h3>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"push folder website-kelas ke github"
+</code></pre></div></div>
+
+<h3 id="update-website-yang-sudah-ada">Update website yang sudah ada</h3>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"update website-kelas di github"
+</code></pre></div></div>
+
+<h3 id="cek-status-deploy">Cek status deploy</h3>
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>"cek status github pages"
+</code></pre></div></div>
+
+<h2 id="publish-dari-wysiwyg-web-builder">Publish dari WYSIWYG Web Builder</h2>
+
+<p>Jangan pakai menu Export — WWWB memakai menu <strong>Publish</strong>.</p>
+
+<ol>
+  <li>Buka project di WYSIWYG Web Builder 20.</li>
+  <li><strong><code class="language-plaintext highlighter-rouge">Menu → File → Publish</code></strong></li>
+  <li>Klik <strong>New</strong> untuk membuat lokasi publish baru.</li>
+  <li>Isi <strong>Description</strong> (nama bebas, mis. <code class="language-plaintext highlighter-rouge">github-pages-kelas6</code>).</li>
+  <li>Pilih <strong>Type = <code class="language-plaintext highlighter-rouge">Local Folder</code></strong>.</li>
+  <li>
+    <p>Isi <strong>Folder</strong> dengan path absolut tujuan:</p>
+
+    <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>C:\Users\Eko Pujiyanto\misterhans77.github.io\wwwb\nama-proyek\
+</code></pre></div>    </div>
+  </li>
+  <li>Klik <strong>OK</strong>, lalu klik <strong>Publish</strong>.</li>
+</ol>
+
+<h3 id="opsi-yang-berguna-di-jendela-publish">Opsi yang berguna di jendela Publish</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Opsi</th>
+      <th>Fungsi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><em>Entire website</em></td>
+      <td>Publish semua halaman (default)</td>
+    </tr>
+    <tr>
+      <td><em>Select page only</em></td>
+      <td>Publish satu halaman saja</td>
+    </tr>
+    <tr>
+      <td><em>Publish all files</em></td>
+      <td>Semua file termasuk gambar</td>
+    </tr>
+    <tr>
+      <td><em>Publish changed files only</em></td>
+      <td>Hanya file yang berubah — lebih cepat saat re-publish</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="catatan-penting-soal-setelan-publish">Catatan penting soal setelan Publish</h3>
+
+<p>Setelan publish <strong>tidak disimpan di dalam project file</strong>, tapi global di:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Documents\WYSIWYG Web Builder\system\publish.dat
+</code></pre></div></div>
+
+<p>Artinya: kalau project <code class="language-plaintext highlighter-rouge">.wbs</code> dipindah ke komputer lain, target publish-nya
+tidak ikut terbawa dan harus dipilih ulang. Kalau ada masalah publish, aktifkan
+log di <strong><code class="language-plaintext highlighter-rouge">Menu → Tools → Options → Publish</code></strong> — log muncul di
+<code class="language-plaintext highlighter-rouge">Documents\WYSIWYG Web Builder\system\publish.log</code>.</p>
+
+<h2 id="push-ke-github">Push ke GitHub</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">cd</span> ~/misterhans77.github.io
+git add wwwb/nama-proyek
+git commit <span class="nt">-m</span> <span class="s2">"add: website nama-proyek"</span>
+git push origin main
+</code></pre></div></div>
+
+<blockquote>
+  <p><strong>Beri timeout yang cukup.</strong> Push pertama via HTTPS bisa lewat dari 60 detik
+di mesin ini. Kalau <code class="language-plaintext highlighter-rouge">git push</code> terlihat timeout, jangan langsung commit ulang —
+cek dulu <code class="language-plaintext highlighter-rouge">git log --oneline -1</code> dan <code class="language-plaintext highlighter-rouge">git status</code> untuk memastikan apakah push
+sebenarnya sudah masuk.</p>
+</blockquote>
+
+<h2 id="url-hasil-deploy">URL Hasil Deploy</h2>
+
+<ul>
+  <li><strong>Root hub</strong>: https://misterhans77.github.io/</li>
+  <li><strong>Folder WWWB</strong>: https://misterhans77.github.io/wwwb/</li>
+  <li><strong>Proyek spesifik</strong>: https://misterhans77.github.io/wwwb/nama-proyek/</li>
+</ul>
+
+<h2 id="catatan">Catatan</h2>
+
+<ul>
+  <li>GitHub Pages auto-deploy ~1 menit setelah push. Deploy pertama kali bisa lebih lama — jangan anggap gagal saat masih 404.</li>
+  <li>WWWB Publish menghasilkan HTML/CSS/JS murni (static) — tidak perlu build step.</li>
+  <li>Hosting Pages itu case-sensitive (Linux): <code class="language-plaintext highlighter-rouge">Logo.PNG</code> dan <code class="language-plaintext highlighter-rouge">logo.png</code> berbeda. Pastikan penamaan file konsisten.</li>
+  <li>Jangan publish file project <code class="language-plaintext highlighter-rouge">.wbs</code> ke folder web — file itu source yang bisa diedit dan akan ikut terunduh publik.</li>
+</ul>
+
+<hr />
+
+<p>Skill Hermes terkait: <code class="language-plaintext highlighter-rouge">wwwb-to-github-pages</code> (pipeline ini), <code class="language-plaintext highlighter-rouge">publish-site</code>
+(deploy multi-provider dengan versioning/rollback).</p>
+
+
+      
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js" integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>
+    <script>anchors.add();</script>
+  </body>
+</html>
