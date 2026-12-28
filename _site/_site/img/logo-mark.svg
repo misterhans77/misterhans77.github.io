@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Eduvation">
-  <path d="M20 1.2 38.8 8.7 20 16.2 1.2 8.7Z" fill="#ff5b1a"/>
-  <path d="M33.2 12.2v9.2" fill="none" stroke="#ff5b1a" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="33.2" cy="23.2" r="2.2" fill="#ff5b1a"/>
-  <rect x="6" y="19.3" width="28" height="5.4" rx="1.1" fill="#ff5b1a"/>
-  <rect x="6" y="27" width="21" height="5.4" rx="1.1" fill="#ff5b1a"/>
-  <rect x="6" y="34.7" width="28" height="4.4" rx="1.1" fill="#ff5b1a" opacity=".55"/>
-</svg>
