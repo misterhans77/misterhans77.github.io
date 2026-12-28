@@ -249,6 +249,11 @@ button{font:inherit;color:inherit}
 .migration-note i{width:6px;height:6px;border-radius:50%;background:var(--amber);margin-top:6px;flex:0 0 auto}
 .migration-notice{display:flex;align-items:flex-start;gap:10px;margin-top:20px;padding:12px 15px;border:1px solid rgba(255,209,102,.32);border-radius:10px;background:rgba(255,209,102,.07);font-size:.86rem;line-height:1.6;color:#e6d5a8;max-width:640px}
 .migration-notice i{width:7px;height:7px;border-radius:50%;background:var(--amber);margin-top:8px;flex:0 0 auto}
+.card-credit{margin-top:12px;font-family:var(--mono);font-size:.62rem;letter-spacing:.03em;line-height:1.55;color:#9aa2ad}
+.card-credit a{color:#cfd5dd;text-decoration:underline;text-decoration-color:rgba(127,168,255,.55);text-underline-offset:3px}
+.project-credit{display:flex;align-items:flex-start;gap:10px;margin-top:20px;padding:12px 15px;border:1px solid rgba(127,168,255,.28);border-radius:10px;background:rgba(127,168,255,.07);font-size:.86rem;line-height:1.6;color:#c8d5eb;max-width:640px}
+.project-credit i{width:7px;height:7px;border-radius:50%;background:var(--blue);margin-top:8px;flex:0 0 auto}
+.project-credit a{color:#eef3fb;text-decoration:underline;text-decoration-color:rgba(127,168,255,.65);text-underline-offset:3px}
 
 /* ---------- Archive ---------- */
 .archive-wrap{margin-top:clamp(48px,6vw,76px);padding-top:clamp(36px,4.5vw,56px);border-top:1px solid var(--line)}
